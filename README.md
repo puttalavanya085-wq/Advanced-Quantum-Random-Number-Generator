@@ -59,12 +59,12 @@ internship-project/
 
 1. Clone the repository:
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
+git clone https://github.com/puttalavanya085-wq/Advanced-Quantum-Random-Number-Generator.git
 ```
 
 2. Open the project folder:
 ```bash
-cd internship-project
+cd Advanced-Quantum-Random-Number-Generator
 ```
 
 3. Install dependencies:
