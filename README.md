@@ -94,3 +94,24 @@ P. Lavanya
 Computer Science and Engineering
 
 Internship Project – 2026
+
+
+## 📸 Project Screenshots
+
+### 1. Quantum RNG Dashboard
+![Quantum RNG](screenshots/quantum_rng.png)
+
+### 2. Statistical Analysis
+![Statistical Analysis](screenshots/statistical_analysis.png)
+
+### 3. Noise and Resilience
+![Noise and Resilience](screenshots/noise_resilience.png)
+
+### 4. Quantum Coin Flip
+![Quantum Coin Flip](screenshots/quantum_coin.png)
+
+### 5. Multi-Bit Generator
+![Multi-Bit Generator](screenshots/multi_bit.png)
+
+### 6. Dashboard Overview
+![Dashboard Overview](screenshots/dashboard.png)
