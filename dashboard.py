@@ -244,14 +244,14 @@ with tab2:
             st.write(f"**{key}:** {value}")
 
 
-        fig, ax = plt.subplots()
+        fig, ax = plt.subplots(figsize=(8, 4))
 
         ax.bar(["Zeros", "Ones"], [results["Zeros"], results["Ones"]])
 
         ax.set_title("Quantum Random Bit Distribution")
         ax.set_ylabel("Number of Bits")
 
-        st.pyplot(fig)
+        st.pyplot(fig, use_container_width=True)
         plt.close(fig)
 
 # ---------------- 3. NOISE AND RESILIENCE ----------------
@@ -614,19 +614,43 @@ with tab10:
         )
 from quality_monitor import monitor_quality
 
+
 with tab11:
     st.header("1-Qubit Quantum Coin Flip")
 
     if st.button("Flip Quantum Coin"):
-        quantum_coin_flip()
-        st.success("Quantum coin flip completed. Check terminal output.")
+        outcome = quantum_coin_flip()
+
+        st.success("Quantum Coin Flip Completed!")
+
+        if outcome == "HEADS":
+            st.markdown("# 🪙 HEADS")
+        else:
+            st.markdown("# 🪙 TAILS")
+
 
 with tab12:
     st.header("Multi-Bit Quantum Number Generator")
 
+    number_of_bits = st.slider(
+        "Select number of bits",
+        min_value=2,
+        max_value=16,
+        value=4
+    )
+
     if st.button("Generate Random Number"):
-        number = generate_random_number(4)
-        st.success(f"Generated Decimal Number: {number}")
+
+        bits, decimal_number = generate_random_number(number_of_bits)
+
+        st.success("Quantum Random Number Generated!")
+
+        col1, col2 = st.columns(2)
+
+        col1.metric("Binary Number", bits)
+        col2.metric("Decimal Number", decimal_number)
+
+
 st.divider()
 
 st.subheader("ℹ️ About This Project")
